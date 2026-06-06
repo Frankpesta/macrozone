@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "2ca0ccec-6b34-49e2-841c-13c987c0ae8c"
+      }
+    },
+    "owner": "pesta_02"
   }
 }
